@@ -83,16 +83,13 @@ Open a Pull Request
 📄 License
 This project is licensed under the MIT License. See the LICENSE file for details.
 
-📚 Helpful Resources
-Flutter Documentation
+## 📚 Helpful Resources
 
-GetX Package
-
-Sqflite Package
-
-SharedPreferences Package
-
-Intl Package
+- [Flutter Documentation](https://flutter.dev/docs)  
+- [GetX Package](https://pub.dev/packages/get)  
+- [Sqflite Package](https://pub.dev/packages/sqflite)  
+- [SharedPreferences Package](https://pub.dev/packages/shared_preferences)  
+- [Intl Package](https://pub.dev/packages/intl)  
 
 📬 Contact
 Feel free to reach out for questions, feedback, or collaboration:
